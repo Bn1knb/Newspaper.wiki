@@ -1,18 +1,18 @@
 <h1>Welcome to the Newspaper wiki!</h1>
-<h3>Overwiew</h3>
-<p>Newspaper it's a home project wich aims reading and postind news.</p>
-<p>Users arent enabled by default and cant post news, its admin role to enable them, after that they can post news.</p>
+<h3>Overview</h3>
+<p>Newspaper is a home project which aims at reading and postind news.</p>
+<p>Users can not post news by default, that function is available after admin enable them.</p>
 <p>Admin can enable and delete user, aslo to grant <code>moderator</code> or <code>admin</code> privilege</p>
-<p>News arent approved by default and cont be shown at the /feed page, news send to a moderator who approves them, and after the approval they are posted to the /feed</p>
+<p>News aren't approved by default and can not be shown at the /feed page, until a moderator approves them</p>
 <p>Moderator can approve and delete posts</p> 
 <h3>Getting started</h3>
 <p>First of all you need to clone this project and open via your favorite ide.</p>
-<p>After first step is done you need to get Mysql installed: visit <a href="https://dev.mysql.com/doc/mysql-getting-started/en/">getting started</a></p>
+<p>When first step is done you need to get Mysql installed: visit <a href="https://dev.mysql.com/doc/mysql-getting-started/en/">getting started</a></p>
 <p>Lauch mysql after instalation (in case of windows you could youse MySql Workbench instead of CLI, see: <a href="https://www.mysql.com/products/workbench/">product page</a>)</p>
 <p>In case of using CLI start mysql <code>mysql -u USERNAME -p -h HOST</code></p>
 <img src="https://pp.userapi.com/c850020/v850020316/1dd613/-ZYB_zNU5og.jpg" alt="">
 <p>Now you're in mysql CLI</p>
-<p>Ok, lets create database schema named newspaper with: <code>create database newspaper;</code></p>
+<p>Ok, lets create database scheme named newspaper with: <code>create database newspaper;</code></p>
 <p>And select it: <code>use newspaper;</code></p>
 <img src="https://pp.userapi.com/c850020/v850020316/1dd6b2/KKnupGY08GY.jpg" alt="">
 <p>After mysql launched and schema created we now can launch and test the application</p>
